@@ -10,7 +10,7 @@ const navLinks = [
 export default function Navbar() {
   return (
     <nav className="sticky top-0 z-20 border-b border-border bg-surface/95 backdrop-blur-sm">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6">
         <div className="flex h-14 items-center justify-between">
           <div className="flex items-center gap-2">
             <div className="flex h-6 w-6 items-center justify-center rounded bg-accent text-surface font-bold text-[10px] uppercase tracking-wider">

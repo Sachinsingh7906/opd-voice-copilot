@@ -29,9 +29,9 @@ export default function Footer() {
   ];
 
   return (
-    <footer className="border-t border-border bg-surface py-10 mt-auto">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 sm:grid-cols-3 gap-12 mb-10">
+    <footer className="border-t border-border bg-surface pt-10 pb-16 mt-auto">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 mb-10">
           <div className="flex flex-col gap-2">
             <div className="flex items-center gap-2">
               <div className="flex h-6 w-6 items-center justify-center rounded bg-accent text-surface font-bold text-[10px] uppercase tracking-wider">

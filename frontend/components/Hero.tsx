@@ -2,10 +2,10 @@ import Link from "next/link";
 
 export default function Hero() {
   return (
-    <section className="px-4 py-10 sm:px-6 lg:px-8 lg:py-16">
-      <div className="max-w-7xl mx-auto">
+    <section className="px-4 sm:px-6 py-6 sm:py-10 lg:py-14">
+      <div className="max-w-6xl mx-auto">
         <div className="lg:grid lg:grid-cols-2 lg:items-center lg:gap-12">
-          <div className="space-y-4 lg:pr-10">
+          <div className="space-y-3 lg:pr-10">
             <span className="inline-flex items-center rounded bg-accent/10 px-2 py-1 text-[10px] font-semibold text-accent uppercase tracking-wider">
               Voice-enabled
             </span>
@@ -30,12 +30,12 @@ export default function Hero() {
                 View Queue
               </Link>
             </div>
-            <div className="mt-6 flex items-center gap-2 px-3 py-2.5 rounded-lg border border-border bg-surface">
+            <div className="mt-4 flex items-center gap-2 px-3 py-2.5 rounded-lg border border-border bg-surface">
               <span className="text-[10px] font-mono tabular-nums text-muted">
-                Active:
+                Counter:
               </span>
               <span className="text-sm font-bold tabular-nums text-ink">
-                247
+                1-4
               </span>
               <span className="px-1 text-[10px] text-muted">
                 ·
@@ -45,6 +45,12 @@ export default function Hero() {
               </span>
               <span className="text-sm font-bold tabular-nums text-ink">
                 6m
+              </span>
+              <span className="px-1 text-[10px] text-muted">
+                ·
+              </span>
+              <span className="text-[10px] font-mono tabular-nums text-muted">
+                Hindi / English
               </span>
             </div>
           </div>
@@ -66,11 +72,47 @@ export default function Hero() {
                     />
                   </svg>
                 </div>
-                <div className="text-center">
-                  <span className="text-sm font-bold tabular-nums text-ink block">
-                    247
+                <div className="hidden lg:flex flex-col items-center gap-1">
+                  <span className="text-[10px] font-bold tabular-nums text-muted uppercase tracking-wider">
+                    Active counters
                   </span>
-                  <span className="text-[10px] text-muted">Daily tokens</span>
+                  <span className="text-sm font-bold tabular-nums text-ink">
+                    26
+                  </span>
+                </div>
+                <div className="hidden lg:grid w-full grid-cols-2 gap-2 text-center border-t border-border pt-3 mt-3">
+                  <div>
+                    <span className="text-[10px] font-bold tabular-nums text-muted uppercase tracking-wider block mb-0.5">
+                      General OPD
+                    </span>
+                    <span className="text-sm font-bold tabular-nums text-ink block">
+                      12
+                    </span>
+                  </div>
+                  <div>
+                    <span className="text-[10px] font-bold tabular-nums text-muted uppercase tracking-wider block mb-0.5">
+                      Ortho
+                    </span>
+                    <span className="text-sm font-bold tabular-nums text-ink block">
+                      8
+                    </span>
+                  </div>
+                  <div>
+                    <span className="text-[10px] font-bold tabular-nums text-muted uppercase tracking-wider block mb-0.5">
+                      Pediatrics
+                    </span>
+                    <span className="text-sm font-bold tabular-nums text-ink block">
+                      6
+                    </span>
+                  </div>
+                  <div>
+                    <span className="text-[10px] font-bold tabular-nums text-muted uppercase tracking-wider block mb-0.5">
+                      Active
+                    </span>
+                    <span className="text-sm font-bold tabular-nums text-ink block">
+                      26
+                    </span>
+                  </div>
                 </div>
               </div>
             </div>
