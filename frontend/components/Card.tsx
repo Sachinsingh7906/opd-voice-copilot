@@ -4,7 +4,7 @@ interface CardProps {
   title: string;
   description: string;
   image?: string;
-  badge?: string;
+  tag?: string;
   action?: {
     label: string;
     href: string;
@@ -15,35 +15,37 @@ export default function Card({
   title,
   description,
   image,
-  badge,
+  tag,
   action,
 }: CardProps) {
   return (
-    <article className="flex flex-col rounded-xl border border-gray-200 bg-white shadow-sm hover:shadow-md transition-shadow dark:border-gray-800 dark:bg-gray-900">
-      {badge && (
-        <span className="mx-4 -mt-3 inline-flex items-center rounded-full bg-indigo-100 px-2.5 py-0.5 text-xs font-semibold text-indigo-700 dark:bg-indigo-900/30 dark:text-indigo-300">
-          {badge}
-        </span>
-      )}
-      {image && (
-        <div className="flex items-center justify-center h-48 overflow-hidden rounded-t-xl bg-gray-100 dark:bg-gray-800">
-          <img
-            src={image}
-            alt={title}
-            className="h-full w-full object-cover"
-            loading="lazy"
-          />
+    <article className="flex flex-col rounded-xl border border-border bg-surface shadow-sm hover:shadow-md transition-shadow">
+      <div className="p-4 flex flex-col flex-1">
+        <div className="flex items-start gap-2 mb-3">
+          {tag && (
+            <span className="inline-flex items-center rounded-full border border-border bg-accent/5 px-2 py-0.5 text-[10px] font-semibold text-accent uppercase tracking-wider shrink-0">
+              {tag}
+            </span>
+          )}
         </div>
-      )}
-      <div className="p-6 flex flex-col flex-1">
-        <h3 className="text-lg font-semibold text-gray-900 dark:text-white">{title}</h3>
-        <p className="mt-2 text-sm text-gray-600 dark:text-gray-400 leading-relaxed">
+        {image && (
+          <div className="flex items-center justify-center h-40 overflow-hidden rounded-lg bg-base mb-4">
+            <img
+              src={image}
+              alt={title}
+              className="h-full w-full object-cover"
+              loading="lazy"
+            />
+          </div>
+        )}
+        <h3 className="text-base font-semibold text-ink">{title}</h3>
+        <p className="mt-2 text-sm text-muted leading-relaxed flex-1">
           {description}
         </p>
         {action && (
           <Link
             href={action.href}
-            className="mt-auto inline-flex items-center gap-1.5 rounded-lg border border-indigo-600 px-3 py-1.5 text-xs font-semibold text-indigo-600 hover:bg-indigo-600 hover:text-white transition-colors dark:border-indigo-400 dark:text-indigo-400 dark:hover:bg-indigo-400 dark:hover:text-white"
+            className="mt-4 inline-flex items-center gap-1 text-sm font-semibold text-accent hover:underline"
           >
             {action.label} &rarr;
           </Link>
