@@ -1,12 +1,12 @@
 @import "tailwindcss";
 
 :root {
-  --clr-base: #F7F6F2;
+  --clr-base: #FAFAFA;
   --clr-surface: #FFFFFF;
-  --clr-border: #E2E0D8;
-  --clr-ink: #142129;
-  --clr-muted: #52606D;
-  --clr-accent: #0F6E6E;
+  --clr-border: #E5E7EB;
+  --clr-ink: #111827;
+  --clr-muted: #52525B;
+  --clr-accent: #18181B;
 }
 
 @theme inline {
@@ -32,5 +32,5 @@ body {
 
 html,
 body {
-  overflow-x: hidden;
+  overflow-x: clip;
 }
